@@ -1,0 +1,6 @@
+interface:
+  display_name: "Reproducible Project Scaffolding"
+  short_description: "Create traceable Python, R, Docker, and bioinformatics projects"
+  default_prompt: "Create a dry-run reproducible project plan, then execute only after exact destination confirmation."
+policy:
+  allow_implicit_invocation: true

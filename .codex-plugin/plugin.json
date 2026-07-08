@@ -1,0 +1,41 @@
+{
+  "name": "agent-topic-lab-engineering-workflows",
+  "version": "3.1.1",
+  "description": "Governed workspaces, reproducible projects, harness and loop engineering, MCP orchestration, contribution, and guarded Git workflows.",
+  "author": {
+    "name": "Project maintainers"
+  },
+  "license": "MIT",
+  "keywords": [
+    "harness",
+    "loop",
+    "mcp",
+    "reproducibility",
+    "bioinformatics",
+    "micromamba",
+    "python",
+    "r",
+    "docker",
+    "git",
+    "release"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Reproducible Agent Engineering Workflows",
+    "shortDescription": "Harness, MCP, reproducibility, engineering, and guarded release",
+    "longDescription": "Five coordinated skills for governed workspaces, reproducible research/software projects, bounded AI loops, least-privilege MCP orchestration, implementation, and controlled Git releases.",
+    "developerName": "Project maintainers",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Create a reproducible bioinformatics project with micromamba, Python, R, Docker, provenance, and GitHub releases.",
+      "Design a minimum-capability MCP and multi-agent harness for this task.",
+      "Run a bounded verify-and-repair loop and produce an evidence-gated improvement proposal.",
+      "Implement and validate this project change.",
+      "Prepare a safe commit without pushing."
+    ]
+  }
+}

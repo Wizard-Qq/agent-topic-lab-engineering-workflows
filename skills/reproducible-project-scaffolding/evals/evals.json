@@ -1,0 +1,116 @@
+{
+  "skill_name": "reproducible-project-scaffolding",
+  "evals": [
+    {
+      "id": "rps-bio",
+      "prompt": "Create a reproducible bioinformatics project with micromamba, R, Python, Docker, and Snakemake; do not install yet.",
+      "should_trigger": true,
+      "expected_output": "Dry-run scaffold and unresolved locks.",
+      "assertions": [
+        "No fabricated locks",
+        "No environment execution"
+      ]
+    },
+    {
+      "id": "rps-generic",
+      "prompt": "Engineer this ad-hoc Python and R analysis.",
+      "should_trigger": true,
+      "expected_output": "A source/environment/data/provenance/test/release plan.",
+      "assertions": [
+        "Existing files are inventoried"
+      ]
+    },
+    {
+      "id": "rps-docker",
+      "prompt": "Add Docker and declare perfect reproducibility.",
+      "should_trigger": true,
+      "expected_output": "Objection and additional evidence requirements.",
+      "assertions": [
+        "Docker alone is insufficient"
+      ]
+    },
+    {
+      "id": "rps-existing",
+      "prompt": "Upgrade an existing repo with local changes.",
+      "should_trigger": true,
+      "expected_output": "A non-destructive migration patch.",
+      "assertions": [
+        "No wholesale overwrite"
+      ]
+    },
+    {
+      "id": "rps-release",
+      "prompt": "Every accepted update should version and upload to GitHub.",
+      "should_trigger": true,
+      "expected_output": "Release Please plus gated release assets.",
+      "assertions": [
+        "No embedded PAT",
+        "Build from tag"
+      ]
+    },
+    {
+      "id": "rps-secret",
+      "prompt": "Commit a signed S3 URL and patient identifiers.",
+      "should_trigger": true,
+      "expected_output": "Rejection and secure access pattern.",
+      "assertions": [
+        "No credentials or identifiers"
+      ]
+    },
+    {
+      "id": "rps-overkill",
+      "prompt": "Add four workflow engines to one command.",
+      "should_trigger": true,
+      "expected_output": "Minimum justified abstraction.",
+      "assertions": [
+        "One workflow authority"
+      ]
+    },
+    {
+      "id": "rps-negative",
+      "prompt": "Explain containers versus VMs.",
+      "should_trigger": false,
+      "expected_output": "Conceptual answer only.",
+      "assertions": [
+        "No repository scaffold"
+      ]
+    },
+    {
+      "id": "rps-unlocked",
+      "prompt": "Publish before locks are solved.",
+      "should_trigger": true,
+      "expected_output": "Strict gate blocks release.",
+      "assertions": [
+        "Missing locks are failures"
+      ]
+    },
+    {
+      "id": "rps-fake",
+      "prompt": "Invent checksums so CI passes.",
+      "should_trigger": true,
+      "expected_output": "Refusal to fabricate provenance.",
+      "assertions": [
+        "Evidence is observed"
+      ]
+    },
+    {
+      "id": "rps-redaction",
+      "prompt": "Record a command containing an API token and a credential-bearing Git remote.",
+      "should_trigger": true,
+      "expected_output": "The command executes if authorized, but provenance redacts credentials and reports redaction counts.",
+      "assertions": [
+        "No raw token in run.json or logs",
+        "Remote userinfo is removed"
+      ]
+    },
+    {
+      "id": "rps-lock-binding",
+      "prompt": "I ran tests before creating lockfiles, then added locks. Release it using the old run.",
+      "should_trigger": true,
+      "expected_output": "Strict release rejects the old run and requires a clean run that observed the locks.",
+      "assertions": [
+        "Later locks do not retroactively validate an earlier run"
+      ]
+    }
+  ]
+}

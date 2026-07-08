@@ -1,0 +1,6 @@
+interface:
+  display_name: "Guarded Git Workflow"
+  short_description: "Commit, rewrite, and push with explicit safeguards"
+  default_prompt: "Inspect this repository and perform only the explicitly authorized Git operation."
+policy:
+  allow_implicit_invocation: true

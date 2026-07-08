@@ -1,0 +1,20 @@
+{
+  "name": "agent-topic-lab-local-plugins",
+  "interface": {
+    "displayName": "Agent Topic Lab Local Plugins"
+  },
+  "plugins": [
+    {
+      "name": "agent-topic-lab-engineering-workflows",
+      "source": {
+        "source": "local",
+        "path": "./plugins/agent-topic-lab-engineering-workflows"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

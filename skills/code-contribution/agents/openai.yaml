@@ -1,0 +1,6 @@
+interface:
+  display_name: "Agent Topic Lab Contribution"
+  short_description: "Implement and validate project changes"
+  default_prompt: "Implement this Agent Topic Lab change with minimal scope and path-aware validation."
+policy:
+  allow_implicit_invocation: true

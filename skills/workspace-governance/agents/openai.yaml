@@ -1,0 +1,6 @@
+interface:
+  display_name: "Workspace Governance"
+  short_description: "PRDs, memory, projects, and reversible execution"
+  default_prompt: "Load the relevant workspace context, prepare the required PRD and progress plan, then execute only within the active confirmation and reversibility gates."
+policy:
+  allow_implicit_invocation: true

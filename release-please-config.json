@@ -1,0 +1,38 @@
+{
+  "packages": {
+    ".": {
+      "release-type": "simple",
+      "extra-files": [
+        {
+          "type": "generic",
+          "path": "VERSION"
+        },
+        {
+          "type": "json",
+          "path": ".codex-plugin/plugin.json",
+          "jsonpath": "$.version"
+        },
+        {
+          "type": "generic",
+          "path": "skills/workspace-governance/SKILL.md"
+        },
+        {
+          "type": "generic",
+          "path": "skills/code-contribution/SKILL.md"
+        },
+        {
+          "type": "generic",
+          "path": "skills/git-commit-conventions/SKILL.md"
+        },
+        {
+          "type": "generic",
+          "path": "skills/harness-loop-engineering/SKILL.md"
+        },
+        {
+          "type": "generic",
+          "path": "skills/reproducible-project-scaffolding/SKILL.md"
+        }
+      ]
+    }
+  }
+}

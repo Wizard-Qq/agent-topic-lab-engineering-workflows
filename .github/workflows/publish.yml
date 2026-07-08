@@ -1,0 +1,75 @@
+name: publish
+
+on:
+  workflow_run:
+    workflows: [ci]
+    types: [completed]
+
+permissions:
+  contents: write
+  id-token: write
+  attestations: write
+
+concurrency:
+  group: publish-main
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: >-
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'push' &&
+      github.event.workflow_run.head_branch == 'main' &&
+      github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          ref: ${{ github.event.workflow_run.head_sha }}
+          fetch-depth: 0
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+      - name: Detect unpublished version
+        id: version
+        shell: bash
+        run: |
+          version=$(awk '{print $1}' VERSION)
+          tag="v${version}"
+          if git ls-remote --exit-code --tags origin "refs/tags/${tag}" >/dev/null 2>&1; then
+            echo "publish=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+            echo "version=${version}" >> "$GITHUB_OUTPUT"
+            echo "tag=${tag}" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Install pinned Agent Skills validator
+        if: steps.version.outputs.publish == 'true'
+        run: python -m pip install 'skills-ref==0.1.1'
+      - name: Build validated release archive
+        if: steps.version.outputs.publish == 'true'
+        shell: bash
+        run: |
+          python tools/build_package.py \
+            --root . \
+            --run-tests \
+            --require-official-validator \
+            --output "dist/agent-topic-lab-engineering-workflows-${{ steps.version.outputs.version }}.zip"
+          sha256sum dist/*.zip > dist/SHA256SUMS.release
+      - uses: actions/attest-build-provenance@0f67c3f4856b2e3261c31976d6725780e5e4c373 # v4.1.1
+        if: steps.version.outputs.publish == 'true' && vars.ENABLE_ATTESTATIONS == 'true'
+        with:
+          subject-path: dist/*.zip
+      - name: Create immutable tag and release after validation
+        if: steps.version.outputs.publish == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          git tag -a "${{ steps.version.outputs.tag }}" -m "Release ${{ steps.version.outputs.tag }}" "${{ github.event.workflow_run.head_sha }}"
+          git push origin "${{ steps.version.outputs.tag }}"
+          gh release create "${{ steps.version.outputs.tag }}" \
+            dist/*.zip dist/SHA256SUMS.release \
+            --verify-tag \
+            --title "${{ steps.version.outputs.tag }}" \
+            --generate-notes

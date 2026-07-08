@@ -1,0 +1,6 @@
+interface:
+  display_name: "Harness and Loop Engineering"
+  short_description: "Orchestrate bounded agents, MCP tools, and evaluated loops"
+  default_prompt: "Design a minimum-capability harness for this task, then run only the explicitly authorized bounded loop."
+policy:
+  allow_implicit_invocation: true

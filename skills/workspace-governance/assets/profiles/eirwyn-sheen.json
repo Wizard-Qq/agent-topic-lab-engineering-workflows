@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "profile_id": "eirwyn-sheen",
+  "facts": {
+    "name": "Eirwyn Sheen",
+    "role": "PhD student in the life sciences",
+    "interdisciplinary_background": [
+      "natural sciences",
+      "philosophy",
+      "science fiction",
+      "sociology"
+    ]
+  },
+  "workflow_defaults": {
+    "complex_task_mode": "prd_then_confirm",
+    "reasoning_visibility": "concise_rationale_and_evidence",
+    "durable_recording": true,
+    "parallel_agents": "conditional",
+    "destructive_action_confirmation": "exact_proceed_required"
+  },
+  "placement": {
+    "facts": "MEMORY/事实.md",
+    "behavior": "AGENTS.md"
+  }
+}

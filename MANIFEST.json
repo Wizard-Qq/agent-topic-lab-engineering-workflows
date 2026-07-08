@@ -1,0 +1,598 @@
+{
+  "schema_version": 2,
+  "package": "agent-topic-lab-engineering-workflows",
+  "version": "3.1.1",
+  "hash_algorithm": "sha256",
+  "files": [
+    {
+      "path": ".codex-plugin/plugin.json",
+      "size": 1468,
+      "sha256": "d57e4b117d7d114a3a768bfafdd3b5b4d25d410363e17c88ddff70cc16691e83"
+    },
+    {
+      "path": ".github/dependabot.yml",
+      "size": 118,
+      "sha256": "883b95e3be554fbadd92b315e4a8c6ea6ca688b64924e22dd61222b07f683507"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "size": 797,
+      "sha256": "8a5e327d7bf254a5c2e5e5f4f54ef740a976c01766779c15cedd70bf19cbefbe"
+    },
+    {
+      "path": ".github/workflows/publish.yml",
+      "size": 2804,
+      "sha256": "a05163b414c40a50edb4d9d42db831898ad68e1fff4b42435930af00945a4a22"
+    },
+    {
+      "path": ".github/workflows/release-pr.yml",
+      "size": 379,
+      "sha256": "993dae3a29e052f2d83f11e962e5dcf0404039ae789a4d40e82569dee194c097"
+    },
+    {
+      "path": ".release-please-manifest.json",
+      "size": 19,
+      "sha256": "f8c669c7af563b699d4496dc68ca1e395238dff12a3c89c0aaeeeb686d19a25c"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "size": 5537,
+      "sha256": "aa59da39caad8ad56062137a6e34c1ca86cd3bad3282da151655acff690080c9"
+    },
+    {
+      "path": "LICENSE",
+      "size": 1076,
+      "sha256": "d5448f7bfe3b564e7c35310d703142a11152eb49cd89046f3731e0a6d2408e20"
+    },
+    {
+      "path": "README.md",
+      "size": 4998,
+      "sha256": "a9950b50d543d087e388b639307ee32e3b1d8dd2aa67849a089916081cd03536"
+    },
+    {
+      "path": "SECURITY.md",
+      "size": 1585,
+      "sha256": "0be4316aa2224a96465c2bddf16c6c0d597e8f30d02efd187e2363e16d660132"
+    },
+    {
+      "path": "VERSION",
+      "size": 33,
+      "sha256": "425916e2b52eda7b276e15cee7717a2336aab87e40fd314ae707786c97918cfa"
+    },
+    {
+      "path": "distribution/marketplace.example.json",
+      "size": 465,
+      "sha256": "a99b66febaebb858861319dcdcfb59e44702479393e49b3fd783bd21572152ec"
+    },
+    {
+      "path": "docs/AUDIT-REMEDIATION-3.1.0.md",
+      "size": 1889,
+      "sha256": "4a8e2552c06498073ec4ff45ba6b81ba11200da2fba834d6180f89ca6c772234"
+    },
+    {
+      "path": "docs/AUDIT-REMEDIATION.md",
+      "size": 3297,
+      "sha256": "8a9e1293aa7bd2ef0d450e02d2488a0c0850f56c1ab1ad638ffa0a570e539249"
+    },
+    {
+      "path": "docs/CRITICAL-INTEGRATION.md",
+      "size": 2415,
+      "sha256": "b742ef435961919b8336da7886c38d50715221db9423af01bda04262899116d2"
+    },
+    {
+      "path": "docs/DESIGN.md",
+      "size": 4527,
+      "sha256": "f3ebd450d4352ef7d0c44cb26afda7d17f78c14a54c5ce396836545ef2960d10"
+    },
+    {
+      "path": "docs/HARNESS-LOOP-ARCHITECTURE.md",
+      "size": 2262,
+      "sha256": "e8189c2bbf209bd0ee212110a2cce0e0aec0dea52c93a0c20026af59f4c047cd"
+    },
+    {
+      "path": "docs/INSTALL.md",
+      "size": 3056,
+      "sha256": "665782338e64b899e366c49d17aaf7c9e80414e8df99601ef35569d75dc2c8c3"
+    },
+    {
+      "path": "docs/LOCAL-TEST-REMEDIATION-3.1.1.md",
+      "size": 1787,
+      "sha256": "36e865c2ae2a15d729954e9ab9218821d18059056c142337666c279336ece497"
+    },
+    {
+      "path": "docs/MCP-ORCHESTRATION.md",
+      "size": 1607,
+      "sha256": "235b565008bf9f208815b5230e7f6b46ecd247b35106de01b3d7699e4f445089"
+    },
+    {
+      "path": "docs/MIGRATION-2.1.0.md",
+      "size": 1536,
+      "sha256": "3966e4c58d8ebc800d7691ddb33a1370faef7eb9df46fe49e290c9800891b0fe"
+    },
+    {
+      "path": "docs/RELEASE-AUTOMATION.md",
+      "size": 1823,
+      "sha256": "954e5c8e8404b63207be8784e13b630efb98942bb004f5b42b047a1ec32f05fb"
+    },
+    {
+      "path": "docs/REPRODUCIBILITY.md",
+      "size": 1792,
+      "sha256": "292873e9e762cc864ee85585d27ff7e3ee0f335bcbb815c2df24ca283febd3c8"
+    },
+    {
+      "path": "docs/RESEARCH-SOURCES.md",
+      "size": 4216,
+      "sha256": "43ff3ee3931156c6554375fe94ec00b9609403f5195678bbff3a6433cdc6c366"
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "size": 3231,
+      "sha256": "5fbd9b224c772dc6ca6dc82f48f7127717fa33812fe04e508a4b1518d617da8b"
+    },
+    {
+      "path": "release-please-config.json",
+      "size": 859,
+      "sha256": "ef2ea2a9afdeb08e34163e5f1ecec99b55421a8d676a7b03380fd1e910c2fbda"
+    },
+    {
+      "path": "skills/code-contribution/SKILL.md",
+      "size": 7796,
+      "sha256": "689f92812b6e42c4316cecf09207bfc2c2d33813a37e636f989cb0a66ffd1375"
+    },
+    {
+      "path": "skills/code-contribution/agents/openai.yaml",
+      "size": 266,
+      "sha256": "8f98deffb1ff772b034bb19110df5ad20e4964a75d568aaffb6a576452220535"
+    },
+    {
+      "path": "skills/code-contribution/evals/evals.json",
+      "size": 4625,
+      "sha256": "27d8326e35b62a79ec0aca707297264350f4390d7bd51aa5f23418c8f8a1ec4b"
+    },
+    {
+      "path": "skills/code-contribution/references/architecture-and-scope.md",
+      "size": 2721,
+      "sha256": "efeaa80e6258d2f6a8223d23a20fbe10c6d724aa194ecf1325f71994af27e621"
+    },
+    {
+      "path": "skills/code-contribution/references/submodule-and-ci.md",
+      "size": 2475,
+      "sha256": "31b2238b60a667f5f164c523a9d372a3a37a0a5fe6c869da51e31a30db7c4241"
+    },
+    {
+      "path": "skills/code-contribution/references/validation-matrix.md",
+      "size": 3096,
+      "sha256": "5e2f63d1d00e67fd64bfbeb11eb559f8f2d9ec6d4e3942b21bf83795396d99fd"
+    },
+    {
+      "path": "skills/code-contribution/scripts/inspect_project.py",
+      "size": 10740,
+      "sha256": "5c5f5aef54b7e3dda8658f9d1040b1abac3be830986dd3c7d917b6d607819238"
+    },
+    {
+      "path": "skills/code-contribution/scripts/plan_validation.py",
+      "size": 8309,
+      "sha256": "8e5eef2ac28039ac52ca067186ca68973a307ddef3400758678f17e86bd9753e"
+    },
+    {
+      "path": "skills/git-commit-conventions/SKILL.md",
+      "size": 8156,
+      "sha256": "bf2bc56e32467d9dbb39c7f7cf10707dcced24920a110485190d5bdcdaed8311"
+    },
+    {
+      "path": "skills/git-commit-conventions/agents/openai.yaml",
+      "size": 268,
+      "sha256": "0534b362f40bb88ddfd02363c5f0e91ced7743edc8a77161b054cd6f9613b09f"
+    },
+    {
+      "path": "skills/git-commit-conventions/evals/evals.json",
+      "size": 4104,
+      "sha256": "29e527b170660be427d090766f1b2a742bd27cd5fdffd4e1ccb90cbaf8964ab0"
+    },
+    {
+      "path": "skills/git-commit-conventions/references/authorization-and-scope.md",
+      "size": 2536,
+      "sha256": "74a00f892de521bf62de74439a1b183611e9205037143995a67e4e69f3e79710"
+    },
+    {
+      "path": "skills/git-commit-conventions/references/history-rewrite.md",
+      "size": 2086,
+      "sha256": "e002c44146900c5cc417b641b8f416ad160641a8e64deff9a6d19ee6c3781ecf"
+    },
+    {
+      "path": "skills/git-commit-conventions/references/identity-signatures-recovery.md",
+      "size": 1686,
+      "sha256": "f3ea5e2e771da106b68df688e392226a3ac1ba99bfea98232dc4b1cfc97c2ffc"
+    },
+    {
+      "path": "skills/git-commit-conventions/references/remote-operations.md",
+      "size": 2406,
+      "sha256": "516d03e722a325d1156c2ef76032f111dbae1627c0c253a80e2b08300e6c89a6"
+    },
+    {
+      "path": "skills/git-commit-conventions/scripts/inspect_repo.py",
+      "size": 4775,
+      "sha256": "73c78e7f1513148f0950adfe3a1243fa47b21be21ddfdccf360dfef14f16e6cb"
+    },
+    {
+      "path": "skills/git-commit-conventions/scripts/prepare_rewrite.py",
+      "size": 5193,
+      "sha256": "07ae9c6a5a0789c54322c8c605f511cc07e0080c9acdddb6cbac718e559ebe69"
+    },
+    {
+      "path": "skills/git-commit-conventions/scripts/safe_push.py",
+      "size": 8183,
+      "sha256": "f7d84296ea547c6ea17ca819d84692a60cc1e17b10310ffb9e9a714acc7f10f2"
+    },
+    {
+      "path": "skills/git-commit-conventions/scripts/verify_rewrite.py",
+      "size": 5411,
+      "sha256": "be2f81db2cd5cefccf062a271729571cc25a078ce0976a54ac0b07f0022461d5"
+    },
+    {
+      "path": "skills/harness-loop-engineering/SKILL.md",
+      "size": 4705,
+      "sha256": "b073a6dd5db11fbc6a5adb786f6dccb53c301ef59cfcd2ee7d3037b88a131a9e"
+    },
+    {
+      "path": "skills/harness-loop-engineering/agents/openai.yaml",
+      "size": 307,
+      "sha256": "691fb8427b2cbd830c535341c48294ed325706e09dc903df6b1c4e18792167a2"
+    },
+    {
+      "path": "skills/harness-loop-engineering/evals/evals.json",
+      "size": 3753,
+      "sha256": "96101f3e572a832474b161440493965cb8ebbd503c6fae1c4174c3fb0ff09d95"
+    },
+    {
+      "path": "skills/harness-loop-engineering/references/ai-scaffolding.md",
+      "size": 541,
+      "sha256": "273b48ae36caaa6f0508a5253ff00772c52432ee566eeab17966ac67de0b8900"
+    },
+    {
+      "path": "skills/harness-loop-engineering/references/harness-contract.md",
+      "size": 697,
+      "sha256": "30f0b180de9a6bfad98d187e15cc25bb91df730069e506f8953ac683f8b32f97"
+    },
+    {
+      "path": "skills/harness-loop-engineering/references/loop-and-promotion.md",
+      "size": 734,
+      "sha256": "77607af3be7963d233e7b40c3c3f72b73173202e8daa0130ca59905c42b9c956"
+    },
+    {
+      "path": "skills/harness-loop-engineering/references/mcp-orchestration.md",
+      "size": 837,
+      "sha256": "f7fe5b5f3b2e495eedf8cc7f511c46a4814d7c56ccc57e7f480803c4f04161e9"
+    },
+    {
+      "path": "skills/harness-loop-engineering/references/observability-and-traces.md",
+      "size": 534,
+      "sha256": "cfe300ed166f0467eabb0afd383f8c5e10fcc63fe08281e31b61ff0d96d845a4"
+    },
+    {
+      "path": "skills/harness-loop-engineering/scripts/analyze_episodes.py",
+      "size": 2963,
+      "sha256": "79f5ee768bc682397ef2f97664acf5713cbc6cc071e43128ac60597ff621b3e4"
+    },
+    {
+      "path": "skills/harness-loop-engineering/scripts/candidate_runner.py",
+      "size": 9334,
+      "sha256": "f70fe6455c222f3cb9972eeef7863d61ee2907384b3ab90e91ffa1872aa40322"
+    },
+    {
+      "path": "skills/harness-loop-engineering/scripts/evaluation_runner.py",
+      "size": 4593,
+      "sha256": "4f7202dae48a155b17a833ae3f159d1f8e5b8c2335ba276ab105107c34c6b8ea"
+    },
+    {
+      "path": "skills/harness-loop-engineering/scripts/harness_common.py",
+      "size": 1221,
+      "sha256": "fc8670a70839a72370a0c04176b6a5f07366cd447a24f83b518dbba46570d1ef"
+    },
+    {
+      "path": "skills/harness-loop-engineering/scripts/loop_runner.py",
+      "size": 12129,
+      "sha256": "7bc48113689ec3466a511a83547453f209f5c3fe25ea8b80b2d7eb97887ad34a"
+    },
+    {
+      "path": "skills/harness-loop-engineering/scripts/mcp_orchestrator.py",
+      "size": 8626,
+      "sha256": "fc739a60264f761453a74e71e5f479d4890790781b2e2b7baa804ee08fddc158"
+    },
+    {
+      "path": "skills/harness-loop-engineering/scripts/mcp_policy.py",
+      "size": 6127,
+      "sha256": "ac56c044e0cf71bc79d383d1364f27098bde1e2127006f393d07eaa2e17bce18"
+    },
+    {
+      "path": "skills/harness-loop-engineering/scripts/plan_harness.py",
+      "size": 6418,
+      "sha256": "1cbfc8a5050e8c1a5b7df3012ac410aeda32a675ef3df441af1c5057a91d30d6"
+    },
+    {
+      "path": "skills/harness-loop-engineering/scripts/project_mcp_server.py",
+      "size": 1082,
+      "sha256": "f3d9795dff75fc87d08670c6366e5c2ac8f4ecbafe5c536ca5ebfb08045cbe66"
+    },
+    {
+      "path": "skills/harness-loop-engineering/scripts/promotion_gate.py",
+      "size": 4387,
+      "sha256": "11858fd389e9b0584403a029fc7ee665506ba9953fe3b0c4de6fabc7cd3997e5"
+    },
+    {
+      "path": "skills/harness-loop-engineering/scripts/runtime_security.py",
+      "size": 12497,
+      "sha256": "b229cd3aef3c35f1e8a91a7dea0f1611066ae91eed43589e985a2bfeed2deebd"
+    },
+    {
+      "path": "skills/reproducible-project-scaffolding/SKILL.md",
+      "size": 4364,
+      "sha256": "4fc4a2a8a44fd10f7c3c3c04bfa536b7adcd6570de18ee3a8d523eb5754a7c42"
+    },
+    {
+      "path": "skills/reproducible-project-scaffolding/agents/openai.yaml",
+      "size": 311,
+      "sha256": "048d36bff997358160d3e3b11feb1256e1c6ccda89acd301f0ca859ff5df94ac"
+    },
+    {
+      "path": "skills/reproducible-project-scaffolding/evals/evals.json",
+      "size": 3613,
+      "sha256": "3c42bf09ca3eef794659c8ffca8ac05659332ed93412603538995a309cd4d8e2"
+    },
+    {
+      "path": "skills/reproducible-project-scaffolding/references/bioinformatics-profile.md",
+      "size": 683,
+      "sha256": "48b1053a637013f81c7c69d202f831b9338c9a63926122cf625e28b1f7f88f44"
+    },
+    {
+      "path": "skills/reproducible-project-scaffolding/references/environment-strategy.md",
+      "size": 602,
+      "sha256": "bdb0753c4fb8d5f417afc6d270cd394602f64334c90e1625ab249df03fd08c04"
+    },
+    {
+      "path": "skills/reproducible-project-scaffolding/references/github-release-and-supply-chain.md",
+      "size": 721,
+      "sha256": "599dedf8888288e39567c2aef5380dcb892da0cea4cb5d0cc0942618422f6ec3"
+    },
+    {
+      "path": "skills/reproducible-project-scaffolding/references/project-contract.md",
+      "size": 641,
+      "sha256": "5338326ea9bcaea0809fef417fa260fe02c384289d862885b59af5e34711ec6a"
+    },
+    {
+      "path": "skills/reproducible-project-scaffolding/scripts/environment_manager.py",
+      "size": 12207,
+      "sha256": "c9edc113618dbc7686593b6d0fe01bbae803985e58e87937e581db8fa3809c0c"
+    },
+    {
+      "path": "skills/reproducible-project-scaffolding/scripts/provenance_common.py",
+      "size": 13380,
+      "sha256": "114a379b31e40da023ea55603e0520b805f567559d410d87ba962e0bef29b5da"
+    },
+    {
+      "path": "skills/reproducible-project-scaffolding/scripts/provenance_run.py",
+      "size": 11156,
+      "sha256": "a66b36c9f785562df853aac1c80e7442414d237c78f216d573eee53740f02fd0"
+    },
+    {
+      "path": "skills/reproducible-project-scaffolding/scripts/release_evidence.py",
+      "size": 4170,
+      "sha256": "90af245071cfe7d29bd034b6cf828f2781c91fe58b02baf1e35484da2956fb2a"
+    },
+    {
+      "path": "skills/reproducible-project-scaffolding/scripts/reproducibility_gate.py",
+      "size": 19050,
+      "sha256": "6f6f84196193a5c9b34b05b1ceaac90e155dfdcf70cdf2311b8e4100d4a7e018"
+    },
+    {
+      "path": "skills/reproducible-project-scaffolding/scripts/scaffold_project.py",
+      "size": 24041,
+      "sha256": "d3cb1ab6d80213904e65bb81632bb3087048d8fe5eee6cdfd57841ad3e3f90b1"
+    },
+    {
+      "path": "skills/workspace-governance/SKILL.md",
+      "size": 9915,
+      "sha256": "d26ef25c084311615d93ffc95933d5af4f9cf0993c6de5322cf36e68312d9c18"
+    },
+    {
+      "path": "skills/workspace-governance/agents/openai.yaml",
+      "size": 339,
+      "sha256": "f7feacb4a3a42691371de21022fdabb1666e786402683eba4fd087c717b1c956"
+    },
+    {
+      "path": "skills/workspace-governance/assets/profiles/eirwyn-sheen.json",
+      "size": 638,
+      "sha256": "16c28d56426170736bb965eed4a6a7e0c7e50b49bd4637feb451648c0b7b77e4"
+    },
+    {
+      "path": "skills/workspace-governance/assets/project-template/AGENTS.md",
+      "size": 260,
+      "sha256": "91bc2174b6cee29d2d5dc82c2e9da1d4ffb203835600f27dd13ee0e82972660f"
+    },
+    {
+      "path": "skills/workspace-governance/assets/project-template/MEMORY/MEMORY.md",
+      "size": 335,
+      "sha256": "cc3024e4d28d1c11bf789e063f27d43a807f174e9487eb733f55685cb56c1e96"
+    },
+    {
+      "path": "skills/workspace-governance/assets/project-template/MEMORY/事实.md",
+      "size": 105,
+      "sha256": "44ba860cf9d1af928d2959282d2120d83d1ea6905263cea5ec38574e8c78fa5e"
+    },
+    {
+      "path": "skills/workspace-governance/assets/project-template/MEMORY/决策点.md",
+      "size": 128,
+      "sha256": "c28e4205679a5674f0e7da67b0ff33fbeb8efbaa5ae54d662da77984f2970593"
+    },
+    {
+      "path": "skills/workspace-governance/assets/project-template/MEMORY/待办.md",
+      "size": 131,
+      "sha256": "3c6108fb3914e54612f632084ccb0801fab60693884d1af86d6659109f8cd6e7"
+    },
+    {
+      "path": "skills/workspace-governance/assets/project-template/Resources/README.md",
+      "size": 109,
+      "sha256": "de2b6d4071c5a4427db4550673c410b7440ba65c56213977d621dd9e9528f97a"
+    },
+    {
+      "path": "skills/workspace-governance/assets/workspace-template/AGENTS.md",
+      "size": 4015,
+      "sha256": "8a26ed53b6e300e1c7061ce4f0cfee64e94cf5e74ce7ee0fc68d74b9532c5143"
+    },
+    {
+      "path": "skills/workspace-governance/assets/workspace-template/MEMORY/MEMORY.md",
+      "size": 319,
+      "sha256": "0ebedbc4b9eb4b0256956a8fa6b5ece85c535bb5cded88f2ae4aebf900dff401"
+    },
+    {
+      "path": "skills/workspace-governance/assets/workspace-template/MEMORY/事实.md",
+      "size": 122,
+      "sha256": "89cd3cad8d2052f5c7e2ad9d850c0d473222b1022e99e0096593e217a0a0e8a7"
+    },
+    {
+      "path": "skills/workspace-governance/assets/workspace-template/MEMORY/决策点.md",
+      "size": 114,
+      "sha256": "c2479a3583d7f66c1270e5b0a6dfd35c76f37f7932508fa33eef5ddcaeb729d4"
+    },
+    {
+      "path": "skills/workspace-governance/assets/workspace-template/MEMORY/待办.md",
+      "size": 109,
+      "sha256": "4f52b37c4ff803b6414a1e7c61025bad2099d3ba525a2b1af1583741c0612d29"
+    },
+    {
+      "path": "skills/workspace-governance/assets/workspace-template/Projects/README.md",
+      "size": 162,
+      "sha256": "acbad950d482e8ddeacb57f553af1dcc4803af86202744946515e900369d98f0"
+    },
+    {
+      "path": "skills/workspace-governance/assets/workspace-template/Resources/README.md",
+      "size": 292,
+      "sha256": "629cd1c10dca49c1bf1ab93c4a8ca52c89aa1c0592f373911f9c43f1ca6aad37"
+    },
+    {
+      "path": "skills/workspace-governance/evals/evals.json",
+      "size": 5561,
+      "sha256": "96e2f509ca3a1d829ee1733a73d332ef9b126b84be83341aa1c64ca72a4a358c"
+    },
+    {
+      "path": "skills/workspace-governance/references/complex-task-protocol.md",
+      "size": 2041,
+      "sha256": "897a2a3ecd5b6997d8dfed20f6800c1a30b4e204e791df4fa57d9b2a1f0c034c"
+    },
+    {
+      "path": "skills/workspace-governance/references/critical-adaptations.md",
+      "size": 2985,
+      "sha256": "7c1348195361b214d8476ec10cf8486dfeab6666bdbcd89f19f097bc96956d2b"
+    },
+    {
+      "path": "skills/workspace-governance/references/memory-and-projects.md",
+      "size": 2452,
+      "sha256": "2634f5a88d2e415719129ae0f5c91c63254385adc3c7ef36c3da5e5381dd27ab"
+    },
+    {
+      "path": "skills/workspace-governance/references/reversibility-and-parallelism.md",
+      "size": 2590,
+      "sha256": "3b8a7f245054ceb61a185168567c48abb6f688750675b4a62c33def99156d85b"
+    },
+    {
+      "path": "skills/workspace-governance/scripts/create_project.py",
+      "size": 3101,
+      "sha256": "12cc0f719efa007884e3cc2c4327486557265f4e5fe48ee3f453203823c6ad6f"
+    },
+    {
+      "path": "skills/workspace-governance/scripts/init_workspace.py",
+      "size": 10027,
+      "sha256": "f53e45601139ed0cc4991a0a24b7afcfaeea983977a417595abb0684fdd108b8"
+    },
+    {
+      "path": "skills/workspace-governance/scripts/inspect_workspace.py",
+      "size": 8134,
+      "sha256": "00984e3bef9c7a1bdbf0e015f04af000e42739e1d43fa554260690e62b5d8b01"
+    },
+    {
+      "path": "skills/workspace-governance/scripts/memory_record.py",
+      "size": 11304,
+      "sha256": "960edfb131fff595d16ae060b7ef6921b29f3a730c08b3de11d4ecd10ea90f29"
+    },
+    {
+      "path": "skills/workspace-governance/scripts/validate_workspace.py",
+      "size": 7758,
+      "sha256": "23934e08268096844b47a565815a4451e65b0f981038ed9c8ba318b94c5f4e1b"
+    },
+    {
+      "path": "skills/workspace-governance/scripts/workspace_common.py",
+      "size": 8828,
+      "sha256": "b755b9fe8ff3d08a5a507c7ba063c073263b969768883d1d0380ef14d5c06e0a"
+    },
+    {
+      "path": "tests/test_audit_regressions.py",
+      "size": 12108,
+      "sha256": "c458f27438a44daeecad11afaa397c1801b759d16c900b68f735614d7383562b"
+    },
+    {
+      "path": "tests/test_git_scripts.py",
+      "size": 10541,
+      "sha256": "ed5fcae5d08aba2b672a383e16e01a80e795d17ed9bf4860ba53b4d9219bad7d"
+    },
+    {
+      "path": "tests/test_harness_loop.py",
+      "size": 16571,
+      "sha256": "5f327f267d9a6eb11f37bdd33fc159f8442e2b485bc987dbf6d9fb18ac36f348"
+    },
+    {
+      "path": "tests/test_package.py",
+      "size": 18580,
+      "sha256": "138c29abd5ead53bd8651232c1d722f5d6f0de39efda51c50c227797b6674770"
+    },
+    {
+      "path": "tests/test_project_scripts.py",
+      "size": 6353,
+      "sha256": "ea5a5b263b7e04dd9b178837c18ea8752634cc501aff48521513d2b67c9ff577"
+    },
+    {
+      "path": "tests/test_release_invariants.py",
+      "size": 6943,
+      "sha256": "e4d99dd1ea1fe7be356a15a3c72c5dc0687e92b272636509b103f883cc917f43"
+    },
+    {
+      "path": "tests/test_reproducible_scaffolding.py",
+      "size": 20756,
+      "sha256": "f776a9d86df43a39591f4eb1b10f2138f70c38abb8357a58a564cf2035610904"
+    },
+    {
+      "path": "tests/test_workspace_governance.py",
+      "size": 16047,
+      "sha256": "5b521ab73bcf0f4e70e53db6184a7428861880036a7daa08ed7b135f7003f9a9"
+    },
+    {
+      "path": "tools/bootstrap_github.py",
+      "size": 3088,
+      "sha256": "348f2e92ca1ebe2fd5c3f550f4fb117a86d6bdc275273811f9ebf082499bf0f2"
+    },
+    {
+      "path": "tools/build_package.py",
+      "size": 8622,
+      "sha256": "1d06a428ae92fd5d5d70f7846eb5bba3a70f4b4ed3a4c74a8c86adf59ab265c4"
+    },
+    {
+      "path": "tools/run_skill_evals.py",
+      "size": 5480,
+      "sha256": "1f10d1c8e5ff7bb337aa8019f3ec3ca19b1fc39ef643dc1530486463ebde3343"
+    },
+    {
+      "path": "tools/run_test_matrix.py",
+      "size": 6703,
+      "sha256": "196dc860733be8747d8989d005c7ac0350c44555ed9f5d03308e25167598e749"
+    },
+    {
+      "path": "tools/setup_local_plugin.py",
+      "size": 9019,
+      "sha256": "aa0e0716c5565d2ba433ed7855ac230cbe17a8154fcc60d5d9399ad710409a60"
+    },
+    {
+      "path": "tools/validate_package.py",
+      "size": 20426,
+      "sha256": "59d473fcbf766bb3d75745efdcb12bcc3939b8e276253779707ca365e4d9e00d"
+    }
+  ]
+}

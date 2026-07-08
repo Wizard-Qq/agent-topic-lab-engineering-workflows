@@ -1,0 +1,26 @@
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: "3.12"
+      - name: Validate package
+        run: python tools/validate_package.py --root .
+      - name: Run isolated regression matrix
+        run: python tools/run_test_matrix.py --root . --jobs 1 --timeout-seconds 180
+      - name: Build deterministic archive
+        run: |
+          VERSION=$(awk '{print $1}' VERSION)
+          python tools/build_package.py --root . --output "dist/agent-topic-lab-engineering-workflows-${VERSION}.zip"
